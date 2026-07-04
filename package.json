@@ -1,0 +1,18 @@
+{
+  "name": "oracolo",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MVP analisi di mercato: notizie + prezzi -> Claude -> scenari su Firestore",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "firebase-admin": "^13.0.1",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
